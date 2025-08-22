@@ -1,0 +1,14 @@
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.AssemblyInfoInputs.cache
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.AssemblyInfo.cs
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.csproj.CoreCompileInputs.cache
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\bin\Debug\net9.0\LINQ1.exe
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\bin\Debug\net9.0\LINQ1.deps.json
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\bin\Debug\net9.0\LINQ1.runtimeconfig.json
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\bin\Debug\net9.0\LINQ1.dll
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\bin\Debug\net9.0\LINQ1.pdb
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.dll
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\refint\LINQ1.dll
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.pdb
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.genruntimeconfig.cache
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\ref\LINQ1.dll

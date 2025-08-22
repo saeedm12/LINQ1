@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|d:\\backend\\c# projects\\linq\\linq1\\linq1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|solutionrelative:linq1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|d:\\backend\\c# projects\\linq\\linq1\\linq1\\listgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|solutionrelative:linq1\\listgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|d:\\backend\\c# projects\\linq\\linq1\\linq1\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|solutionrelative:linq1\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|d:\\backend\\c# projects\\linq\\linq1\\linq1\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|solutionrelative:linq1\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|d:\\backend\\c# projects\\linq\\linq1\\linq1\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20480A4B-36FC-4CF8-AA7D-E28FC5536733}|LINQ1\\LINQ1.csproj|solutionrelative:linq1\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListGenerator.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\ListGenerator.cs",
+              "RelativeDocumentMoniker": "LINQ1\\ListGenerator.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\ListGenerator.cs",
+              "RelativeToolTip": "LINQ1\\ListGenerator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:37:48.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Customer.cs",
+              "RelativeDocumentMoniker": "LINQ1\\Customer.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Customer.cs",
+              "RelativeToolTip": "LINQ1\\Customer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:34:07.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Order.cs",
+              "RelativeDocumentMoniker": "LINQ1\\Order.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Order.cs",
+              "RelativeToolTip": "LINQ1\\Order.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:34:00.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Product.cs",
+              "RelativeDocumentMoniker": "LINQ1\\Product.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Product.cs",
+              "RelativeToolTip": "LINQ1\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:33:52.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Program.cs",
+              "RelativeDocumentMoniker": "LINQ1\\Program.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\LinQ\\LINQ1\\LINQ1\\Program.cs",
+              "RelativeToolTip": "LINQ1\\Program.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:30:01.206Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
