@@ -1,4 +1,5 @@
-﻿using static LINQ1.ListGenerator;
+﻿using System.Collections.Generic;
+using static LINQ1.ListGenerator;
 namespace LINQ1
 
 {
@@ -135,6 +136,96 @@ namespace LINQ1
 
             #endregion
 
+            #region Set Operators
+            //var result = ProductList.Select(x => x.Category).Distinct();
+
+            //var Seq1 = ProductList.Select(x => x.ProductName.First()).Distinct();
+            //var Seq2 = CustomerList.Select(x => x.CustomerName.First()).Distinct();
+
+            //var result = Seq1.Union(Seq2);
+
+            //var result = Seq1.Intersect(Seq2);
+
+            //var result = Seq1.Except(Seq2);
+
+            //var Seq1 = ProductList.Select(x => x.ProductName.TakeLast(3).ToArray());
+            //var Seq2 = CustomerList.Select(x => x.CustomerName.TakeLast(3).ToArray());
+
+            //var result = Seq1.Union(Seq2);
+
+
+
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            #endregion
+
+            #region Partitioning Operators
+            //var result = CustomerList.Where(x=>x.Country=="USA").SelectMany(x=>x.Orders).Take(3);
+            //var result = CustomerList.Where(x=>x.Country=="USA").SelectMany(x=>x.Orders).Skip(2);
+
+
+
+            //int[] Arr = { 5, 4, 1, 3, 9, 8, 6, 7, 2, 0 };
+            //var result = Arr.TakeWhile((N, I) => N > I);
+            //var result = Arr.Where(N=>N%3==0);  
+
+
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            #endregion
+
+            #region Quantifiers
+            //var result = words.Any(w=>w.Contains("ei"));
+            #endregion
+
+            #region Grouping Operators
+            //var result = ProductList.Where(p=>p.UnitsInStock==0).GroupBy(p=>p.Category);
+            //var result = ProductList.Where(p=>p.UnitsInStock>0).GroupBy(p=>p.Category);
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine();
+            //    Console.WriteLine(item.Key);
+            //    Console.WriteLine("===========================");
+                
+            //    foreach (var product in item)
+            //    {
+            //        Console.WriteLine(product); 
+            //    }
+            //}
+
+            List<int> numbers = new List<int>{ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 };
+
+            //var result1 = numbers.GroupBy(x=>x%5==0).FirstOrDefault(g=>g.Key==true);
+            //var result2 = numbers.GroupBy(x=>x%5==1).FirstOrDefault(g=>g.Key==true);
+            //var result2 = numbers.GroupBy(x => x % 5 == 2).FirstOrDefault(g => g.Key == true);
+            //var result2 = numbers.GroupBy(x => x % 5 == 3).FirstOrDefault(g => g.Key == true);
+            //var result2 = numbers.GroupBy(x => x % 5 == 4).FirstOrDefault(g => g.Key == true);
+            //foreach (var nums in result2)
+            //{
+
+            //    if (result2!=null)
+            //    {
+            //          Console.WriteLine(nums);
+            //    }
+            //}
+
+            //var result = words.GroupBy(w => w.First());
+            //foreach (var words1 in result)
+            //{
+            //    Console.WriteLine(words1.Key); 
+            //}
+
+            string[] Arr = { "from", "salt", "earn", "last", "near", "form" };
+            var result = Arr.GroupBy(word => String.Concat(word.OrderBy(c => c)));
+            foreach (var word in result)
+            {
+                Console.WriteLine($"Group: {string.Join(", ", word)}");
+            }
+            #endregion
 
 
 

@@ -12,3 +12,4 @@ D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\refint\LINQ1.dll
 D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.pdb
 D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.genruntimeconfig.cache
 D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\ref\LINQ1.dll
+D:\Backend\C# Projects\LinQ\LINQ1\LINQ1\obj\Debug\net9.0\LINQ1.sourcelink.json

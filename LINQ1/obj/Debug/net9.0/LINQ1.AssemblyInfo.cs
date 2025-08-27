@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LINQ1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+685c9f3d1a4f37fd2caa240214ef3b47483e8831")]
 [assembly: System.Reflection.AssemblyProductAttribute("LINQ1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LINQ1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
